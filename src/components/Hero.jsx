@@ -82,15 +82,13 @@ export default function Hero() {
               >
                 Get in touch
               </button>
-              <a
-                href={process.env.NEXT_PUBLIC_RESUME_URL || '/resume.pdf'}
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href="/resume"
                 className="group inline-flex cursor-pointer items-center gap-2 rounded-md border border-white/15 px-6 py-3 text-sm text-gray-200 transition-colors hover:border-white/40 hover:text-white"
               >
                 View Resume
                 <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
+              </Link>
             </div>
           </div>
 
